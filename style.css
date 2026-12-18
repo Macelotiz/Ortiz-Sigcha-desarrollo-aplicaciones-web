@@ -88,7 +88,9 @@ header {
 .texto-destacado {
     color: var(--color-lila);
     font-family: var(--fuente-titulos);
-    font-weight: 500;
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
 }
 
 .seccion-inicio .lead {
@@ -98,6 +100,26 @@ header {
 .mascota-inicio {
     max-width: 380px;
     width: 100%;
+    animation: flotar 5s ease-in-out infinite;
+    filter: drop-shadow(0 0 18px rgba(59, 130, 246, 0.35));
+}
+
+@keyframes flotar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.eslogan {
+    color: var(--color-blanco);
+    font-family: var(--fuente-titulos);
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-bottom: 20px;
 }
 
 /* Botones */
@@ -144,6 +166,18 @@ header {
     color: var(--color-negro);
 }
 
+.btn-conocer {
+    background-color: var(--color-verde);
+    border-color: var(--color-verde);
+    color: var(--color-negro);
+}
+
+.btn-conocer:hover {
+    background-color: #059669;
+    border-color: #059669;
+    color: var(--color-negro);
+}
+
 /* Quiénes somos */
 
 .imagen-aprendizaje {
@@ -180,6 +214,39 @@ header {
     border-top-color: var(--color-verde);
 }
 
+.icono-servicio {
+    width: 55px;
+    height: 55px;
+    background-color: rgba(59, 130, 246, 0.12);
+    color: #2563EB;
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.tarjeta-ia .icono-servicio {
+    background-color: rgba(155, 124, 246, 0.15);
+    color: #7950C9;
+}
+
+.tarjeta-progreso .icono-servicio {
+    background-color: rgba(16, 185, 129, 0.12);
+    color: #047857;
+}
+
+.icono-servicio i {
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-servicio:hover .icono-servicio i {
+    transform: scale(1.15);
+}
+
 /* Artículo */
 
 .bloque-articulo {
@@ -191,6 +258,18 @@ header {
 .mascota-articulo {
     width: 100%;
     max-width: 180px;
+    animation: lectura 6s ease-in-out infinite;
+    transform-origin: center bottom;
+}
+
+@keyframes lectura {
+    0%, 100% {
+        transform: rotate(-3deg);
+    }
+
+    50% {
+        transform: rotate(3deg);
+    }
 }
 
 /* Multimedia */
@@ -286,6 +365,20 @@ footer hr {
         margin-bottom: 15px;
     }
 
+    .texto-destacado {
+        font-size: 2rem;
+    }
+
+    .eslogan {
+        font-size: 1.2rem;
+    }
+
+    .icono-servicio {
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+    }
+
     .nav-link {
         margin: 5px 0;
     }
@@ -296,5 +389,25 @@ footer hr {
 
     .bloque-articulo {
         text-align: center;
+    }
+}
+
+/* Accesibilidad: reducción de movimiento */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .mascota-inicio,
+    .mascota-articulo {
+        animation: none;
+    }
+
+    .tarjeta-servicio,
+    .icono-servicio i {
+        transition: none;
+    }
+
+    .tarjeta-servicio:hover,
+    .tarjeta-servicio:hover .icono-servicio i {
+        transform: none;
     }
 }
