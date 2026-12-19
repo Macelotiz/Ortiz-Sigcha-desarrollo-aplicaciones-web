@@ -334,45 +334,116 @@
             </div>
         </section>
 
-        <!-- Sección de contacto con información de comunicación y redes sociales -->
+        <!-- Sección de contacto con formulario y enlaces estilizados (Parte Marcelo) -->
+        <section id="contacto" class="seccion-contacto py-5">
+            <div class="container">
+                <h2 class="text-center mb-3">Contacto</h2>
+                <p class="text-center mb-4">
+                    ¿Tienes dudas o deseas conocer más sobre nuestro proyecto académico? 
+                    Escríbenos o comunícate a través de nuestros canales oficiales.
+                </p>
 
-        <section id="contacto">
-            <h2>Contacto</h2>
-            
-            <p>¿Tienes dudas o deseas conocer más sobre nuestro proyecto académico? </p>
-            
-            <p><strong>Comunícate con nosotros:</strong> </p>
-            
-            <ul>
-                <li><strong>Correo electrónico:</strong> <a href="mailto:contacto@cognelvia.edu.ec">contacto@cognelvia.example</a></li>
-                <li><strong>Teléfono:</strong> <a href="tel:+593991234567">+593 99 123 4567</a></li>
-                <li><strong>Dirección:</strong> Ecuador</li>
-            </ul>
+                <div class="row g-4 align-items-stretch">
+                    <!-- Columna izquierda: Información de contacto y botones estilizados -->
+                    <div class="col-12 col-lg-5">
+                        <div class="card h-100 shadow-sm border-0 p-3 tarjeta-contacto">
+                            <div class="card-body">
+                                <h3 class="h5 mb-3">Canales de comunicación</h3>
+                                
+                                <div class="d-grid gap-2 mb-4">
+                                    <a href="mailto:contacto@cognelvia.edu.ec" class="btn btn-principal text-start">
+                                        <i class="bi bi-envelope-fill me-2" aria-hidden="true"></i>contacto@cognelvia.edu.ec
+                                    </a>
+                                    <a href="tel:+593991234567" class="btn btn-secundario text-start">
+                                        <i class="bi bi-telephone-fill me-2" aria-hidden="true"></i>+593 99 123 4567
+                                    </a>
+                                    <a href="https://maps.google.com/?q=Ecuador" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary text-start">
+                                        <i class="bi bi-geo-alt-fill me-2" aria-hidden="true"></i>Ecuador (Ver ubicación)
+                                    </a>
+                                </div>
 
-            <h3>Redes sociales y canales digitales</h3>
-            <ul>
-                <li><a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
-                <li><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-                <li><a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-                <li><a href="https://github.com/Macelotiz/S2-desarrollo-aplicaciones-web" target="_blank" rel="noopener noreferrer">GitHub del Proyecto</a></li>
-            </ul>
+                                <h3 class="h6 mb-3">Redes sociales y repositorio</h3>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary">
+                                        <i class="bi bi-facebook me-1" aria-hidden="true"></i>Facebook
+                                    </a>
+                                    <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-danger">
+                                        <i class="bi bi-instagram me-1" aria-hidden="true"></i>Instagram
+                                    </a>
+                                    <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-info">
+                                        <i class="bi bi-linkedin me-1" aria-hidden="true"></i>LinkedIn
+                                    </a>
+                                    <a href="https://github.com/Macelotiz/S2-desarrollo-aplicaciones-web" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-dark">
+                                        <i class="bi bi-github me-1" aria-hidden="true"></i>GitHub
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Columna derecha: Formulario de contacto con Bootstrap -->
+                    <div class="col-12 col-lg-7">
+                        <div class="card h-100 shadow-sm border-0 p-3 tarjeta-contacto">
+                            <div class="card-body">
+                                <h3 class="h5 mb-3">Envíanos un mensaje</h3>
+                                <form action="#" method="post">
+                                    <div class="row g-3">
+                                        <div class="col-12 col-md-6">
+                                            <label for="nombre" class="form-label">Nombre completo</label>
+                                            <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Ej. Marcelo Ortiz" required>
+                                        </div>
+                                        <div class="col-12 col-md-6">
+                                            <label for="correo" class="form-label">Correo electrónico</label>
+                                            <input type="email" class="form-control" id="correo" name="correo" placeholder="nombre@ejemplo.com" required>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="asunto" class="form-label">Asunto</label>
+                                            <input type="text" class="form-control" id="asunto" name="asunto" placeholder="¿En qué podemos ayudarte?" required>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="mensaje" class="form-label">Mensaje</label>
+                                            <textarea class="form-control" id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                                        </div>
+                                        <div class="col-12 text-end">
+                                            <button type="submit" class="btn btn-principal px-4">
+                                                <i class="bi bi-send-fill me-2" aria-hidden="true"></i>Enviar mensaje
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
         
     </main>
     
-    <!-- Sección de horarios de atención e información sobre promociones -->
-    <aside>
-        <h3>Horarios de atención e información sobre promociones</h3>
-        <p><strong>Horario de soporte académico:</strong> Lunes a Viernes de 08:00 a 18:00.</p>
-        <p><strong>Promoción de lanzamiento:</strong> Acceso gratuito a las rutas de diagnóstico inicial para estudiantes universitarios durante el ciclo académico actual.</p>
+    <!-- Sección de horarios de atención e información sobre promociones (Parte Marcelo) -->
+    <aside class="seccion-aside py-4">
+        <div class="container">
+            <div class="row g-3 p-3 m-3 rounded shadow-sm bg-light align-items-center text-center text-md-start">
+                <div class="col-12 col-md-6">
+                    <h3 class="h5 mb-2"><i class="bi bi-clock-fill me-2" aria-hidden="true"></i>Horario de atención</h3>
+                    <p class="mb-0"><strong>Soporte académico:</strong> Lunes a Viernes de 08:00 a 18:00.</p>
+                </div>
+                <div class="col-12 col-md-6">
+                    <h3 class="h5 mb-2"><i class="bi bi-stars me-2" aria-hidden="true"></i>Promoción de lanzamiento</h3>
+                    <p class="mb-0">Acceso gratuito a las rutas de diagnóstico inicial para estudiantes universitarios durante el ciclo académico actual.</p>
+                </div>
+            </div>
+        </div>
     </aside>
 
-    <!-- Pie de página con información necesaria acerca del desarrollo de Cognelvia -->
-    <footer>
-        <hr>
-        <p><strong>Estudiantes:</strong> Marcelo Iván Ortiz Gallegos y Joselyn Alexandra Sigcha Quinga</p>
-        <p><strong>Asignatura:</strong> Desarrollo de Aplicaciones Web</p>
-        <p><strong>Año:</strong> 2026</p>
+    <!-- Pie de página con información acerca del desarrollo de Cognelvia (Parte Marcelo) -->
+    <footer class="footer-cognelvia py-4 text-center">
+        <div class="container">
+            <hr class="mb-3">
+            <p class="mb-1"><strong>Estudiantes:</strong> Marcelo Iván Ortiz Gallegos y Joselyn Alexandra Sigcha Quinga</p>
+            <p class="mb-1"><strong>Asignatura:</strong> Desarrollo de Aplicaciones Web</p>
+            <p class="mb-0"><strong>Año:</strong> 2026</p>
+        </div>
     </footer>
     
     <!-- Agrega JavaScript de Bootstrap para los componentes interactivos -->
