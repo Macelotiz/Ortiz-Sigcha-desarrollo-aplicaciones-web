@@ -1,140 +1,80 @@
-
-/* Colores y tipografías */
-
+/* Variables de color y tipografía */
 :root {
-    --color-azul: #3B82F6;
-    --color-verde: #10B981;
-    --color-coral: #FF7E51;
-    --color-lila: #9B7CF6;
     --color-oscuro: #071226;
-    --color-gris: #F1F5F9;
-    --color-negro: #05090F;
+    --color-azul: #3B82F6;
+    --color-morado: #8B5CF6;
+    --color-verde: #10B981;
     --color-blanco: #FFFFFF;
-
-    --fuente-titulos: 'Rubik', sans-serif;
+    --color-gris: #64748B;
+    --color-fondo-claro: #F8FAFC;
+    --fuente-titulo: 'Rubik', sans-serif;
     --fuente-texto: 'Inter', sans-serif;
 }
 
 /* Estilos generales */
-
 body {
-    background-color: var(--color-gris);
-    color: var(--color-negro);
     font-family: var(--fuente-texto);
-    font-size: 16px;
-    line-height: 1.6;
-    margin: 0;
-}
-
-h1, h2, h3 {
-    font-family: var(--fuente-titulos);
-}
-
-h1 {
-    font-size: 3rem;
-    font-weight: 700;
-}
-
-h2 {
     color: var(--color-oscuro);
-    font-size: 2rem;
-    font-weight: 600;
-}
-
-h3 {
-    color: var(--color-oscuro);
-    font-size: 1.2rem;
-    font-weight: 600;
-}
-
-/* Encabezado y menú de navegación */
-
-header {
     background-color: var(--color-blanco);
-    box-shadow: 0 2px 8px rgba(7, 18, 38, 0.08);
 }
 
-.navbar {
-    padding: 15px 0;
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--fuente-titulo);
+    font-weight: 600;
 }
 
+/* Barra de navegación */
 .logo {
-    width: 200px;
+    width: 220px;
     height: auto;
 }
 
+.navbar {
+    box-shadow: 0 2px 10px rgba(7, 18, 38, 0.08);
+}
+
 .nav-link {
-    font-family: var(--fuente-titulos);
     font-weight: 500;
-    color: var(--color-oscuro);
-    margin: 0 5px;
+    color: var(--color-oscuro) !important;
+    transition: color 0.2s ease;
 }
 
 .nav-link:hover {
-    color: #1D4ED8;
+    color: var(--color-azul) !important;
 }
 
 /* Sección Inicio */
-
 .seccion-inicio {
-    background: linear-gradient(
-        120deg,
-        var(--color-oscuro),
-        #172B50
-    );
+    background-color: var(--color-oscuro);
     color: var(--color-blanco);
 }
 
 .texto-destacado {
-    color: var(--color-lila);
-    font-family: var(--fuente-titulos);
+    color: #93C5FD;
     font-size: 2.8rem;
     font-weight: 700;
-    margin-bottom: 15px;
-}
-
-.seccion-inicio .lead {
-    color: var(--color-gris);
-}
-
-.mascota-inicio {
-    max-width: 380px;
-    width: 100%;
-    animation: flotar 5s ease-in-out infinite;
-    filter: drop-shadow(0 0 18px rgba(59, 130, 246, 0.35));
-}
-
-@keyframes flotar {
-    0%, 100% {
-        transform: translateY(0);
-    }
-
-    50% {
-        transform: translateY(-12px);
-    }
 }
 
 .eslogan {
-    color: var(--color-blanco);
-    font-family: var(--fuente-titulos);
-    font-size: 1.4rem;
-    font-weight: 400;
-    margin-bottom: 20px;
-}
-
-/* Botones */
-
-.btn {
-    font-family: var(--fuente-titulos);
+    font-size: 1.25rem;
+    color: #E2E8F0;
     font-weight: 500;
-    border-radius: 8px;
 }
 
+.mascota-inicio {
+    max-width: 340px;
+    width: 100%;
+}
+
+/* Botones personalizados */
 .btn-principal {
     background-color: var(--color-azul);
-    color: var(--color-negro);
-    border: 1px solid var(--color-azul);
-    padding: 10px 20px;
+    color: var(--color-blanco);
+    border: 2px solid var(--color-azul);
+    border-radius: 8px;
+    font-weight: 500;
+    padding: 0.6rem 1.25rem;
+    transition: all 0.2s ease;
 }
 
 .btn-principal:hover {
@@ -146,138 +86,71 @@ header {
 .btn-secundario {
     background-color: transparent;
     color: var(--color-blanco);
-    border: 1px solid var(--color-lila);
-    padding: 10px 20px;
+    border: 2px solid var(--color-morado);
+    border-radius: 8px;
+    font-weight: 500;
+    padding: 0.6rem 1.25rem;
+    transition: all 0.2s ease;
 }
 
 .btn-secundario:hover {
-    background-color: var(--color-lila);
-    color: var(--color-negro);
+    background-color: var(--color-morado);
+    color: var(--color-blanco);
 }
 
-.btn-outline-primary {
-    color: #1D4ED8;
-    border-color: var(--color-azul);
-}
-
-.btn-outline-primary:hover {
-    background-color: var(--color-azul);
-    border-color: var(--color-azul);
-    color: var(--color-negro);
-}
-
-.btn-conocer {
-    background-color: var(--color-verde);
-    border-color: var(--color-verde);
-    color: var(--color-negro);
-}
-
-.btn-conocer:hover {
-    background-color: #059669;
-    border-color: #059669;
-    color: var(--color-negro);
-}
-
-/* Quiénes somos */
-
+/* Sección Quiénes somos */
 .imagen-aprendizaje {
-    width: 100%;
-    border-radius: 16px;
-    box-shadow: 0 5px 15px rgba(7, 18, 38, 0.12);
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(7, 18, 38, 0.1);
 }
 
-/* Servicios */
-
+/* Sección Servicios */
 .seccion-servicios {
-    background-color: var(--color-blanco);
+    background-color: var(--color-fondo-claro);
 }
 
 .tarjeta-servicio {
-    background-color: var(--color-gris);
     border: 1px solid #E2E8F0;
-    border-top: 4px solid var(--color-azul);
     border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(7, 18, 38, 0.06);
-    transition: transform 0.3s, box-shadow 0.3s;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .tarjeta-servicio:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 18px rgba(7, 18, 38, 0.12);
-}
-
-.tarjeta-ia {
-    border-top-color: var(--color-lila);
-}
-
-.tarjeta-progreso {
-    border-top-color: var(--color-verde);
+    box-shadow: 0 10px 24px rgba(7, 18, 38, 0.1);
 }
 
 .icono-servicio {
-    width: 55px;
-    height: 55px;
-    background-color: rgba(59, 130, 246, 0.12);
-    color: #2563EB;
-    border-radius: 12px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    font-size: 28px;
-    margin-bottom: 18px;
-}
-
-.tarjeta-ia .icono-servicio {
-    background-color: rgba(155, 124, 246, 0.15);
-    color: #7950C9;
+    font-size: 2rem;
+    color: var(--color-azul);
+    margin-bottom: 0.75rem;
 }
 
 .tarjeta-progreso .icono-servicio {
-    background-color: rgba(16, 185, 129, 0.12);
-    color: #047857;
+    color: var(--color-verde);
 }
 
-.icono-servicio i {
-    transition: transform 0.3s ease;
+.tarjeta-ia .icono-servicio {
+    color: var(--color-morado);
 }
 
-.tarjeta-servicio:hover .icono-servicio i {
-    transform: scale(1.15);
-}
-
-/* Artículo */
-
+/* Artículo Tecnología y aprendizaje */
 .bloque-articulo {
-    background-color: var(--color-blanco);
-    border-left: 4px solid var(--color-lila);
+    background-color: #EEF2FF;
+    border-left: 4px solid var(--color-morado);
     border-radius: 12px;
 }
 
 .mascota-articulo {
+    max-width: 170px;
     width: 100%;
-    max-width: 180px;
-    animation: lectura 6s ease-in-out infinite;
-    transform-origin: center bottom;
 }
 
-@keyframes lectura {
-    0%, 100% {
-        transform: rotate(-3deg);
-    }
-
-    50% {
-        transform: rotate(3deg);
-    }
-}
-
-/* Multimedia */
-
+/* Sección Multimedia */
 .video {
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 5px 15px rgba(7, 18, 38, 0.12);
+    box-shadow: 0 8px 20px rgba(7, 18, 38, 0.12);
 }
 
 /* Contacto */
@@ -290,6 +163,37 @@ header {
     border: 1px solid #E2E8F0;
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(7, 18, 38, 0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tarjeta-contacto:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(7, 18, 38, 0.12);
+}
+
+/* Asegura contraste legible en el botón de teléfono (btn-secundario) */
+.seccion-contacto .btn-secundario {
+    color: var(--color-oscuro);
+    background-color: transparent;
+}
+
+.seccion-contacto .btn-secundario:hover {
+    color: var(--color-blanco);
+}
+
+/* Botón de ubicación con contraste legible al pasar el mouse */
+.btn-ubicacion {
+    color: #475569;
+    border: 1px solid #CBD5E1;
+    background-color: var(--color-blanco);
+    transition: all 0.2s ease;
+}
+
+.btn-ubicacion:hover,
+.btn-ubicacion:focus {
+    color: var(--color-blanco);
+    background-color: #475569;
+    border-color: #475569;
 }
 
 .form-label {
@@ -301,6 +205,7 @@ header {
     border-radius: 8px;
     padding: 10px;
     border: 1px solid #CBD5E1;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .form-control:focus {
@@ -337,9 +242,7 @@ footer hr {
 }
 
 /* Diseño responsivo (media queries) */
-
 @media (max-width: 767px) {
-
     h1 {
         font-size: 2rem;
     }
@@ -369,93 +272,23 @@ footer hr {
         font-size: 2rem;
     }
 
-    .eslogan {
-        font-size: 1.2rem;
-    }
-
-    .icono-servicio {
-        width: 48px;
-        height: 48px;
-        font-size: 24px;
-    }
-
-    .nav-link {
-        margin: 5px 0;
-    }
-
-    .bloque-informacion {
-        text-align: center;
-    }
-
-    .bloque-articulo {
-        text-align: center;
-    }
-}
-
-/* Accesibilidad: reducción de movimiento */
-
-@media (prefers-reduced-motion: reduce) {
-
-    .mascota-inicio,
-    .mascota-articulo {
-        animation: none;
-    }
-
-    .tarjeta-servicio,
-    .icono-servicio i {
-        transition: none;
-    }
-
-    .tarjeta-servicio:hover,
-    .tarjeta-servicio:hover .icono-servicio i {
-        transform: none;
-    }
-}
-/* =========================================
-   Estilos Contacto, Aside y Footer (Marcelo)
-   ========================================= */
-.tarjeta-contacto {
-    border-radius: 12px;
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.tarjeta-contacto:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12) !important;
-}
-
-.seccion-contacto .form-control {
-    border-radius: 8px;
-    padding: 0.65rem 0.9rem;
-    border: 1px solid #ced4da;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-.seccion-contacto .form-control:focus {
-    border-color: #0d6efd;
-    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
-}
-
-.seccion-aside .rounded {
-    border-left: 5px solid #0d6efd;
-}
-
-.footer-cognelvia {
-    background-color: #f8f9fa;
-    font-size: 0.95rem;
-}
-
-/* Media query para adaptar diseño a tablets y celulares */
-@media (max-width: 768px) {
     .seccion-contacto .tarjeta-contacto {
         padding: 1rem !important;
     }
 
-    .seccion-aside .m-3 {
+    .bloque-informacion {
         margin: 0.5rem 0 !important;
     }
 
     .seccion-contacto button[type="submit"] {
         width: 100%;
+    }
+}
+
+/* Accesibilidad: reduce animaciones si el usuario lo prefiere */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation: none !important;
     }
 }
