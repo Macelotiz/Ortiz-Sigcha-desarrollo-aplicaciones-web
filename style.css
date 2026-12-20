@@ -155,15 +155,17 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Contacto */
 
-.seccion-contacto {
-    background-color: var(--color-blanco);
+.seccion-contacto .btn-secundario {
+    color: var(--color-oscuro);
+    background-color: transparent;
+    border: 2px solid var(--color-morado);
 }
 
-.tarjeta-contacto {
-    border: 1px solid #E2E8F0;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(7, 18, 38, 0.06);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
+.seccion-contacto .btn-secundario:hover,
+.seccion-contacto .btn-secundario:focus {
+    color: var(--color-blanco);
+    background-color: var(--color-morado);
+    border-color: var(--color-morado);
 }
 
 .tarjeta-contacto:hover {
