@@ -346,44 +346,50 @@
                 <div class="row g-4 align-items-stretch">
                     <!-- Columna izquierda: Información de contacto y botones estilizados -->
                     <div class="col-12 col-lg-5">
-                        <div class="card h-100 shadow-sm border-0 p-3 tarjeta-contacto">
+                        <div class="card h-100 p-3 tarjeta-contacto">
                             <div class="card-body">
                                 <h3 class="h5 mb-3">Canales de comunicación</h3>
                                 
                                 <div class="d-grid gap-2 mb-4">
-                                    <a href="mailto:contacto@cognelvia.edu.ec" class="btn btn-principal text-start">
-                                        <i class="bi bi-envelope-fill me-2" aria-hidden="true"></i>contacto@cognelvia.edu.ec
+                                    <a href="mailto:contacto@cognelvia.example" class="btn btn-principal text-start">
+                                        <i class="bi bi-envelope-fill me-2" aria-hidden="true"></i>contacto@cognelvia.example
                                     </a>
-                                    <a href="tel:+593991234567" class="btn btn-secundario text-start">
+                                    <a href="tel:+593991234567" class="btn btn-telefono text-start">
                                         <i class="bi bi-telephone-fill me-2" aria-hidden="true"></i>+593 99 123 4567
                                     </a>
-                                    <a href="https://maps.google.com/?q=Ecuador" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary text-start">
+                                    <a href="https://maps.google.com/?q=Ecuador" target="_blank" rel="noopener noreferrer" class="btn btn-ubicacion text-start">
                                         <i class="bi bi-geo-alt-fill me-2" aria-hidden="true"></i>Ecuador (Ver ubicación)
                                     </a>
                                 </div>
 
                                 <h3 class="h6 mb-3">Redes sociales y repositorio</h3>
-                                <div class="d-flex flex-wrap gap-2">
+                                <div class="redes-sociales">
                                     <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary">
                                         <i class="bi bi-facebook me-1" aria-hidden="true"></i>Facebook
                                     </a>
                                     <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-danger">
                                         <i class="bi bi-instagram me-1" aria-hidden="true"></i>Instagram
                                     </a>
-                                    <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-info">
+                                    <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-linkedin">
                                         <i class="bi bi-linkedin me-1" aria-hidden="true"></i>LinkedIn
                                     </a>
-                                    <a href="https://github.com/Macelotiz/S2-desarrollo-aplicaciones-web" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-dark">
+                                    <a href="https://github.com/Macelotiz/Ortiz-Sigcha-desarrollo-aplicaciones-web" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-dark">
                                         <i class="bi bi-github me-1" aria-hidden="true"></i>GitHub
                                     </a>
                                 </div>
+
+                                <p class="small text-muted mt-3 mb-0">
+                                    Los datos de contacto y enlaces sociales son demostrativos
+                                    para fines académicos.
+                                </p>
+                                
                             </div>
                         </div>
                     </div>
 
                     <!-- Columna derecha: Formulario de contacto con Bootstrap -->
                     <div class="col-12 col-lg-7">
-                        <div class="card h-100 shadow-sm border-0 p-3 tarjeta-contacto">
+                        <div class="card h-100 p-3 tarjeta-contacto">
                             <div class="card-body">
                                 <h3 class="h5 mb-3">Envíanos un mensaje</h3>
                                 <form action="#" method="post">
@@ -423,7 +429,7 @@
     <!-- Sección de horarios de atención e información sobre promociones (Parte Marcelo) -->
     <aside class="seccion-aside py-4">
         <div class="container">
-            <div class="row g-3 p-3 m-3 rounded shadow-sm bg-light align-items-center text-center text-md-start">
+            <div class="row g-3 p-3 m-3 bloque-informacion shadow-sm align-items-center text-center text-md-start">
                 <div class="col-12 col-md-6">
                     <h3 class="h5 mb-2"><i class="bi bi-clock-fill me-2" aria-hidden="true"></i>Horario de atención</h3>
                     <p class="mb-0"><strong>Soporte académico:</strong> Lunes a Viernes de 08:00 a 18:00.</p>
@@ -439,6 +445,11 @@
     <!-- Pie de página con información acerca del desarrollo de Cognelvia (Parte Marcelo) -->
     <footer class="footer-cognelvia py-4 text-center">
         <div class="container">
+
+            <img src="./img/cognelvia-imagotipo-blanco.svg"
+                 alt="Cognelvia"
+                 class="img-fluid logo-footer mb-2">
+
             <hr class="mb-3">
             <p class="mb-1"><strong>Estudiantes:</strong> Marcelo Iván Ortiz Gallegos y Joselyn Alexandra Sigcha Quinga</p>
             <p class="mb-1"><strong>Asignatura:</strong> Desarrollo de Aplicaciones Web</p>
